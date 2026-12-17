@@ -1,0 +1,29 @@
+# --- SECURITY: never commit the browser profile ---
+# chrome-profile/ holds a live signed-in Google session: Cookies,
+# Device Bound Sessions, Login Data, Web Data, History and Local State
+# (which carries the os_crypt key that decrypts them).
+# Committing this directory is equivalent to publishing your account.
+chrome-profile/
+**/chrome-profile/
+
+# Runtime temp dirs created next to the output folder
+.aistudio_dl_tmp/
+.flow_dl_tmp/
+
+# Generated media / project output
+*.wav
+*.mp3
+*.zip
+raw_assets/
+vo.wav
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
